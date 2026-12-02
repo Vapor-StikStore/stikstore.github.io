@@ -344,6 +344,21 @@
       "added": "2026-10-29",
       "featured": false,
       "verified": true
+    },
+    {
+      "id": "madeira",
+      "name": "Madeira",
+      "developerName": "willfaust",
+      "bundleIdentifier": "com.willfaust.madeora",
+      "repository": "willfaust/Madeira",
+      "subtitle": "Run Windows PC games on iPhone.",
+      "icon": "https://raw.githubusercontent.com/willfaust/Madeira/main/app/Madeira/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "platforms": ["ios"],
+      "tags": ["emulator"],
+      "status": "active",
+      "added": "2026-12-02",
+      "featured": false,
+      "verified": false
     }
   ]
 }
