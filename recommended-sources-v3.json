@@ -316,21 +316,6 @@
       "verified": true
     },
     {
-      "id": "melocafe",
-      "name": "MeloCafe",
-      "developerName": "stossy11",
-      "bundleIdentifier": "com.stossy11.MeloCafe",
-      "repository": "stossy11/MeloCafe",
-      "icon": "https://raw.githubusercontent.com/stossy11/MeloCafe/1.0/MeloCafe/MeloCafe/Assets/Assets.xcassets/AppIcon.imageset/AppIcon.png",
-      "platforms": [
-        "ios"
-      ],
-      "status": "active",
-      "added": "2026-10-29",
-      "featured": false,
-      "verified": true
-    },
-    {
       "id": "touchhle",
       "name": "touchHLE",
       "developerName": "touchHLE",
