@@ -1,0 +1,661 @@
+{
+  "format": "stikstore.recommended",
+  "version": 4,
+  "updated": "2026-12-10",
+  "sources": [
+    {
+      "id": "armsx2",
+      "url": "https://ios.armsx2.net/apps.json",
+      "name": "ARMSX2 iOS",
+      "subtitle": "PlayStation 2 emulation for iPhone and iPad.",
+      "icon": "https://ios.armsx2.net/assets/icon.png?v=d83ffc2a",
+      "platforms": [
+        "ios"
+      ],
+      "tags": [
+        "emulator"
+      ],
+      "status": "active",
+      "added": "2026-10-29",
+      "featured": false,
+      "verified": true,
+      "category": "Emulators"
+    },
+    {
+      "id": "kernarium",
+      "url": "https://raw.githubusercontent.com/imxieyi/Kernarium/main/sideload/source.json",
+      "name": "Kernarium",
+      "subtitle": "Run Android on iPhone and iPad using a native Linux kernel.",
+      "icon": "https://raw.githubusercontent.com/imxieyi/Kernarium/main/sideload/andarium.png",
+      "platforms": [
+        "ios"
+      ],
+      "tags": [
+        "compatibility"
+      ],
+      "status": "active",
+      "added": "2026-12-10",
+      "featured": false,
+      "verified": false,
+      "category": "Compatibility"
+    },
+    {
+      "id": "crystall1ne",
+      "url": "https://alt.crystall1ne.dev",
+      "name": "crystall1ne.dev",
+      "subtitle": "The source for everything crystall1nedev.",
+      "icon": "https://alt.crystall1ne.dev/resources/media/the_icon.png",
+      "platforms": [
+        "ios"
+      ],
+      "status": "active",
+      "added": "2026-10-29",
+      "featured": false,
+      "verified": true,
+      "category": "Other Apps"
+    },
+    {
+      "id": "dukex",
+      "url": "https://raw.githubusercontent.com/MaftyManicEMU/DukeX/master/altsource/source.json",
+      "name": "DukeX",
+      "subtitle": "Xbox Emulation on iOS",
+      "icon": "https://raw.githubusercontent.com/MaftyManicEMU/DukeX/master/altsource/assets/dukex-icon.png",
+      "platforms": [
+        "ios"
+      ],
+      "tags": [
+        "emulator"
+      ],
+      "status": "active",
+      "added": "2026-10-29",
+      "featured": false,
+      "verified": true,
+      "category": "Emulators"
+    },
+    {
+      "id": "empo",
+      "url": "https://raw.githubusercontent.com/mateo-m/empo-app/main/altstore-source.json",
+      "name": "Empo",
+      "subtitle": "Run RPG Maker and PSDK games on iPhone and iPad.",
+      "icon": "https://raw.githubusercontent.com/mateo-m/empo-app/main/docs/media/empo-icon.png",
+      "platforms": [
+        "ios"
+      ],
+      "tags": [
+        "emulator"
+      ],
+      "status": "active",
+      "added": "2026-10-29",
+      "featured": false,
+      "verified": false,
+      "category": "Emulators"
+    },
+    {
+      "id": "feather",
+      "url": "https://raw.githubusercontent.com/claration/Feather/refs/heads/main/app-repo.json",
+      "name": "Feather",
+      "icon": "https://github.com/khcrysalis/Feather/blob/v1.x/iOS/Resources/Icons/Main/Mac@3x.png?raw=true",
+      "platforms": [
+        "ios"
+      ],
+      "tags": [
+        "tools"
+      ],
+      "status": "active",
+      "added": "2026-10-29",
+      "featured": false,
+      "verified": true,
+      "category": "Utilities"
+    },
+    {
+      "id": "fusion",
+      "url": "https://raw.githubusercontent.com/yodaluca23/Fusion-AltStore/refs/heads/main/source.json",
+      "name": "Exate's Fusion Cave",
+      "subtitle": "Fusion till we get back on the AppStore",
+      "icon": "https://avatars.githubusercontent.com/u/71751652",
+      "platforms": [
+        "ios",
+        "tvos"
+      ],
+      "status": "active",
+      "added": "2026-10-29",
+      "featured": false,
+      "verified": false,
+      "category": "Other Apps"
+    },
+    {
+      "id": "husk",
+      "url": "https://raw.githubusercontent.com/Leviidev/Husk/main/altsource.json",
+      "name": "Husk",
+      "subtitle": "Android apps and games on your iPhone.",
+      "icon": "https://raw.githubusercontent.com/Leviidev/Husk/main/src/app/Husk/Assets.xcassets/AppIcon.appiconset/Icon-Default.png",
+      "platforms": [
+        "ios"
+      ],
+      "tags": [
+        "compatibility"
+      ],
+      "status": "active",
+      "added": "2026-10-29",
+      "featured": false,
+      "verified": true,
+      "category": "Compatibility"
+    },
+    {
+      "id": "ish",
+      "url": "https://ish.app/altstore.json",
+      "name": "iSH",
+      "icon": "https://ish.app/assets/icon-full.png",
+      "platforms": [
+        "ios"
+      ],
+      "tags": [
+        "tools"
+      ],
+      "status": "active",
+      "added": "2026-10-29",
+      "featured": false,
+      "verified": true,
+      "category": "Utilities"
+    },
+    {
+      "id": "libretro-nightly",
+      "url": "https://buildbot.libretro.com/nightly/apple/ios-arm64/altstore.json",
+      "name": "Libretro",
+      "icon": "https://github.com/libretro/RetroArch/raw/master/pkg/apple/iOS/Resources/Media.xcassets/AppIcon.appiconset/Icon-83.5-3.png",
+      "platforms": [
+        "ios"
+      ],
+      "tags": [
+        "emulator",
+        "nightly"
+      ],
+      "status": "active",
+      "added": "2026-10-29",
+      "featured": false,
+      "verified": true,
+      "category": "Emulators"
+    },
+    {
+      "id": "libretro",
+      "url": "https://buildbot.libretro.com/stable/altstore.json",
+      "name": "Libretro",
+      "icon": "https://github.com/libretro/RetroArch/raw/master/pkg/apple/iOS/Resources/Media.xcassets/AppIcon.appiconset/Icon-83.5-3.png",
+      "platforms": [
+        "ios"
+      ],
+      "tags": [
+        "emulator"
+      ],
+      "status": "active",
+      "added": "2026-10-29",
+      "featured": false,
+      "verified": true,
+      "category": "Emulators"
+    },
+    {
+      "id": "livecontainer-nightly",
+      "url": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/apps_nightly.json",
+      "name": "LiveContainer (nightly)",
+      "icon": "https://raw.githubusercontent.com/LiveContainer/LiveContainer/main/screenshots/AppIcon1024.png",
+      "platforms": [
+        "ios"
+      ],
+      "tags": [
+        "tools",
+        "nightly"
+      ],
+      "status": "active",
+      "added": "2026-10-29",
+      "featured": false,
+      "verified": true,
+      "category": "Utilities"
+    },
+    {
+      "id": "livecontainer",
+      "url": "https://github.com/LiveContainer/LiveContainer/releases/download/1.0/apps.json",
+      "name": "LiveContainer",
+      "icon": "https://raw.githubusercontent.com/LiveContainer/LiveContainer/main/screenshots/AppIcon1024.png",
+      "platforms": [
+        "ios"
+      ],
+      "tags": [
+        "tools"
+      ],
+      "status": "active",
+      "added": "2026-10-29",
+      "featured": false,
+      "verified": true,
+      "category": "Utilities"
+    },
+    {
+      "id": "manic-emu",
+      "url": "https://apps.manicemu.site/altstore",
+      "name": "Manic EMU",
+      "subtitle": "Retro Emulation, Redefined.",
+      "icon": "https://apps.manicemu.site/images/manicicon.jpg",
+      "platforms": [
+        "ios"
+      ],
+      "tags": [
+        "emulator"
+      ],
+      "status": "active",
+      "added": "2026-10-29",
+      "featured": false,
+      "verified": true,
+      "category": "Emulators"
+    },
+    {
+      "id": "oatmealdome",
+      "url": "https://altstore.oatmealdome.me/",
+      "name": "OatmealDome",
+      "icon": "https://cdn.oatmealdome.me/dolphinios/AppIcon.appiconset/ios_marketing1024x1024.png",
+      "platforms": [
+        "ios"
+      ],
+      "tags": [
+        "emulator"
+      ],
+      "status": "active",
+      "added": "2026-10-29",
+      "featured": false,
+      "verified": true,
+      "category": "Emulators"
+    },
+    {
+      "id": "provenance",
+      "url": "https://provenance-emu.com/apps.json",
+      "name": "Provenance Emulator",
+      "icon": "https://raw.githubusercontent.com/Provenance-Emu/Provenance/develop/Provenance/Resources/Assets.xcassets/AppIcon.appiconset/iTunesArtwork%402x.png",
+      "platforms": [
+        "ios"
+      ],
+      "tags": [
+        "emulator"
+      ],
+      "status": "active",
+      "added": "2026-10-29",
+      "featured": false,
+      "verified": true,
+      "category": "Emulators"
+    },
+    {
+      "id": "reynard",
+      "url": "https://github.com/minh-ton/reynard-browser/releases/download/0.0.1-a1/source.json",
+      "name": "Reynard Browser",
+      "icon": "https://github.com/user-attachments/assets/1c42dda2-b778-4342-9f94-8f852c3ad652",
+      "platforms": [
+        "ios"
+      ],
+      "tags": [
+        "browser"
+      ],
+      "status": "active",
+      "added": "2026-10-29",
+      "featured": false,
+      "verified": true,
+      "category": "Browsers"
+    },
+    {
+      "id": "stikdebug",
+      "url": "https://stikdebug.xyz/index.json",
+      "name": "StikDebug",
+      "icon": "https://github.com/StikDebug/StikDebug/blob/main/assets/StikDebug.png?raw=true",
+      "platforms": [
+        "ios"
+      ],
+      "tags": [
+        "tools",
+        "jit"
+      ],
+      "status": "active",
+      "added": "2026-10-29",
+      "featured": false,
+      "verified": true,
+      "category": "Utilities"
+    },
+    {
+      "id": "utm",
+      "url": "https://alt.getutm.app",
+      "name": "UTM",
+      "subtitle": "Virtual machines for iOS",
+      "icon": "https://alt.getutm.app/icon.png",
+      "platforms": [
+        "ios"
+      ],
+      "tags": [
+        "virtualization"
+      ],
+      "status": "active",
+      "added": "2026-10-29",
+      "featured": false,
+      "verified": true,
+      "category": "Virtualization"
+    },
+    {
+      "id": "folio-paperless",
+      "url": "https://github.com/Kirari04/folio-paperless/releases/latest/download/altstore-source.json",
+      "name": "Folio for Paperless",
+      "subtitle": "Paperless-ngx client for iPhone. Uses your server and caches documents locally.",
+      "icon": "https://raw.githubusercontent.com/Kirari04/folio-paperless/v0.3.5/assets/images/icon.png",
+      "platforms": [
+        "ios"
+      ],
+      "tags": [
+        "productivity"
+      ],
+      "status": "active",
+      "added": "2026-12-10",
+      "featured": false,
+      "verified": false,
+      "category": "Productivity"
+    },
+    {
+      "id": "kioku",
+      "url": "https://github.com/krmanik/kioku/releases/latest/download/altstore.json",
+      "name": "Kioku",
+      "subtitle": "Independent Anki port with add-ons. Use trusted add-ons and trusted networks for LAN sync.",
+      "icon": "https://raw.githubusercontent.com/krmanik/kioku/main/shared/icon/kioku-1024.png",
+      "platforms": [
+        "ios"
+      ],
+      "tags": [
+        "education"
+      ],
+      "status": "active",
+      "added": "2026-12-10",
+      "featured": false,
+      "verified": false,
+      "category": "Education"
+    },
+    {
+      "id": "qbitcontrol",
+      "url": "https://raw.githubusercontent.com/Michael-128/qBitControl-releases/main/source-classic.json",
+      "name": "qBitControl",
+      "subtitle": "Remote qBittorrent client. Paid Patreon source; use HTTPS with certificate checks.",
+      "icon": "https://raw.githubusercontent.com/Michael-128/qBitControl/main/qBitControl/Assets.xcassets/AppIcon.appiconset/logo1.png",
+      "platforms": [
+        "ios"
+      ],
+      "tags": [
+        "tools"
+      ],
+      "status": "active",
+      "added": "2026-12-10",
+      "featured": false,
+      "verified": false,
+      "category": "Utilities"
+    },
+    {
+      "id": "scummvm",
+      "url": "https://raw.githubusercontent.com/Vapor-StikStore/stikstore.github.io/refs/heads/main/sources/scummvm.json",
+      "name": "ScummVM",
+      "subtitle": "Classic adventure games using your own game files. Source maintained by StikStore.",
+      "icon": "https://raw.githubusercontent.com/scummvm/scummvm/v2026.4.0/dists/ios7/Images.xcassets/AppIcon.appiconset/icon4-1024.png",
+      "platforms": [
+        "ios"
+      ],
+      "tags": [
+        "games"
+      ],
+      "status": "active",
+      "added": "2026-12-10",
+      "featured": false,
+      "verified": false,
+      "category": "Games"
+    },
+    {
+      "id": "twindesk",
+      "url": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/altstore.json",
+      "name": "TwinDesk",
+      "subtitle": "Clipboard and file sharing with a trusted companion computer.",
+      "icon": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/ios/TwinDesk/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "platforms": [
+        "ios"
+      ],
+      "tags": [
+        "tools"
+      ],
+      "status": "active",
+      "added": "2026-12-10",
+      "featured": false,
+      "verified": false,
+      "category": "Utilities"
+    },
+    {
+      "id": "rebelancap",
+      "url": "https://raw.githubusercontent.com/rebelancap/all-ports/main/apps-ios.json",
+      "name": "rebelancap Ports",
+      "subtitle": "Native game ports for iPhone and iPad. Supply your own game data where required.",
+      "icon": "https://raw.githubusercontent.com/rebelancap/all-ports/main/assets/source-icon.png",
+      "platforms": [
+        "ios"
+      ],
+      "tags": [
+        "games"
+      ],
+      "status": "active",
+      "added": "2026-12-10",
+      "featured": false,
+      "verified": false,
+      "category": "Games",
+      "appCategories": {
+        "com.rebelancap.soh": "Decomp Games",
+        "com.rebelancap.2ship": "Decomp Games",
+        "com.rebelancap.spaghettikart": "Decomp Games",
+        "com.rebelancap.starship": "Decomp Games",
+        "com.rebelancap.lighthouse": "Decomp Games",
+        "com.rebelancap.ghostship": "Decomp Games",
+        "com.rebelancap.paperboat": "Decomp Games",
+        "com.rebelancap.goldeneye": "Decomp Games",
+        "com.rebelancap.perfectdark": "Decomp Games",
+        "com.rebelancap.projectmidas": "Decomp Games"
+      }
+    },
+    {
+      "id": "stremio-ios",
+      "url": "https://gorlev.github.io/stremio-altstore/stremio-ios.json",
+      "name": "Stremio (iOS)",
+      "subtitle": "Community-maintained source for official Stremio iOS releases.",
+      "icon": "https://gorlev.github.io/stremio-altstore/stremio-icon-512.png",
+      "platforms": [
+        "ios"
+      ],
+      "tags": [
+        "entertainment"
+      ],
+      "status": "active",
+      "added": "2026-12-10",
+      "featured": false,
+      "verified": false,
+      "category": "Entertainment"
+    },
+    {
+      "id": "stremio-tvos",
+      "url": "https://gorlev.github.io/stremio-altstore/stremio-tvos.json",
+      "name": "Stremio (tvOS)",
+      "subtitle": "Community-maintained source for official Stremio Apple TV releases.",
+      "icon": "https://gorlev.github.io/stremio-altstore/stremio-icon-512.png",
+      "platforms": [
+        "tvos"
+      ],
+      "tags": [
+        "entertainment"
+      ],
+      "status": "active",
+      "added": "2026-12-10",
+      "featured": false,
+      "verified": false,
+      "category": "Entertainment"
+    },
+    {
+      "id": "sm64coopdx",
+      "url": "https://raw.githubusercontent.com/LeoManrique/sm64coopdx-ios/main/apps.json",
+      "name": "SM64CoopDX",
+      "subtitle": "Unofficial native multiplayer port of Super Mario 64. Requires your own legally acquired ROM.",
+      "icon": "https://raw.githubusercontent.com/LeoManrique/sm64coopdx-ios/main/res/icon.icon/Assets/icon.png",
+      "platforms": [
+        "ios"
+      ],
+      "tags": [
+        "games"
+      ],
+      "status": "active",
+      "added": "2026-12-10",
+      "featured": false,
+      "verified": false,
+      "category": "Decomp Games"
+    },
+    {
+      "id": "portquarry",
+      "url": "https://atomsprout.com/portquarry/altstore.json",
+      "name": "PortQuarry",
+      "subtitle": "Run the original iOS 6 of the iPhone 4 on a modern iPhone or iPad. Downloads Apple's firmware on first launch.",
+      "icon": "https://atomsprout.com/portquarry/assets/icon.png",
+      "platforms": [
+        "ios"
+      ],
+      "tags": [
+        "emulator"
+      ],
+      "status": "active",
+      "added": "2026-12-10",
+      "featured": false,
+      "verified": false,
+      "category": "Emulators"
+    },
+    {
+      "id": "dusklight",
+      "url": "https://twilitrealm.dev/apps.json",
+      "name": "Dusklight",
+      "subtitle": "Reverse-engineered reimplementation of Twilight Princess. Requires your own copy of the original game.",
+      "icon": "https://twilitrealm.dev/altstore/dusklight.png?v=2026-05-25-2",
+      "platforms": [
+        "ios"
+      ],
+      "tags": [
+        "games"
+      ],
+      "status": "active",
+      "added": "2026-12-10",
+      "featured": false,
+      "verified": false,
+      "category": "Decomp Games"
+    }
+  ],
+  "apps": [
+    {
+      "id": "aetherps4",
+      "name": "AetherPS4",
+      "developerName": "Leviidev",
+      "bundleIdentifier": "com.aether.ps4ios",
+      "repository": "Leviidev/AetherPS4",
+      "subtitle": "PS4 emulator for iOS and iPadOS.",
+      "icon": "https://raw.githubusercontent.com/Leviidev/AetherPS4/main/AetherPS4-iOS/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "platforms": [
+        "ios"
+      ],
+      "status": "active",
+      "added": "2026-10-29",
+      "featured": false,
+      "verified": true,
+      "category": "Emulators"
+    },
+    {
+      "id": "touchhle",
+      "name": "touchHLE",
+      "developerName": "touchHLE",
+      "bundleIdentifier": "org.touchhle.app",
+      "repository": "johnny901901901/touchHLE-for-iOS",
+      "icon": "https://raw.githubusercontent.com/johnny901901901/touchHLE-for-iOS/ios-host/platform/ios/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "platforms": [
+        "ios"
+      ],
+      "status": "active",
+      "added": "2026-10-29",
+      "featured": false,
+      "verified": false,
+      "category": "Emulators"
+    },
+    {
+      "id": "xenios",
+      "name": "XeniOS",
+      "developerName": "XeniOS",
+      "bundleIdentifier": "com.xenios.app",
+      "repository": "xenios-jp/XeniOS",
+      "icon": "https://raw.githubusercontent.com/xenios-jp/XeniOS/xenios/assets/apple/AppIcon.xcassets/AppIcon.appiconset/ios-marketing-1024.png",
+      "platforms": [
+        "ios"
+      ],
+      "status": "active",
+      "added": "2026-10-29",
+      "featured": false,
+      "verified": true,
+      "category": "Emulators"
+    },
+    {
+      "id": "madeira",
+      "name": "Madeira",
+      "developerName": "willfaust",
+      "bundleIdentifier": "com.willfaust.madeora",
+      "repository": "willfaust/Madeira",
+      "subtitle": "Run Windows PC games on iPhone.",
+      "icon": "https://raw.githubusercontent.com/willfaust/Madeira/main/app/Madeira/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "platforms": [
+        "ios"
+      ],
+      "tags": [
+        "emulator"
+      ],
+      "status": "active",
+      "added": "2026-12-02",
+      "featured": false,
+      "verified": false,
+      "category": "Emulators"
+    },
+    {
+      "id": "openttdpad",
+      "name": "OpenTTDPad",
+      "developerName": "chrissotraidis",
+      "bundleIdentifier": "com.chrissotraidis.openttdpad",
+      "repository": "chrissotraidis/OpenTTDPad",
+      "assetPattern": "^OpenTTDPad-unsigned\\.ipa$",
+      "subtitle": "Unofficial OpenTTD preview for iPadOS 17+. Includes free game assets; online features are optional.",
+      "icon": "https://raw.githubusercontent.com/chrissotraidis/OpenTTDPad/v0.2.1/os/ios/AppIcon.png",
+      "platforms": [
+        "ios"
+      ],
+      "tags": [
+        "games",
+        "preview"
+      ],
+      "status": "active",
+      "added": "2026-12-10",
+      "featured": false,
+      "verified": false,
+      "category": "Games"
+    },
+    {
+      "id": "osu-lazer",
+      "name": "osu!lazer",
+      "developerName": "ppy",
+      "bundleIdentifier": "sh.ppy.osulazer",
+      "repository": "ppy/osu",
+      "assetPattern": "^osu\\.iOS\\.ipa$",
+      "subtitle": "Rhythm game for iOS 15+. Online play uses an account and public gameplay records.",
+      "icon": "https://raw.githubusercontent.com/ppy/osu/2026.1117.0-lazer/osu.iOS/AppIcon76x76@2x~ipad.png",
+      "platforms": [
+        "ios"
+      ],
+      "tags": [
+        "games"
+      ],
+      "status": "active",
+      "added": "2026-12-10",
+      "featured": false,
+      "verified": false,
+      "category": "Games"
+    }
+  ]
+}

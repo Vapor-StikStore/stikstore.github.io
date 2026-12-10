@@ -1,7 +1,7 @@
 {
   "format": "stikstore.recommended",
   "version": 3,
-  "updated": "2026-12-10",
+  "updated": "2026-10-29",
   "sources": [
     {
       "id": "armsx2",
@@ -19,23 +19,6 @@
       "added": "2026-10-29",
       "featured": false,
       "verified": true
-    },
-        {
-      "id": "kernarium",
-      "url": "https://raw.githubusercontent.com/imxieyi/Kernarium/main/sideload/source.json",
-      "name": "Kernarium",
-      "subtitle": "Run Android on iPhone and iPad using a native Linux kernel.",
-      "icon": "https://raw.githubusercontent.com/imxieyi/Kernarium/main/sideload/andarium.png",
-      "platforms": [
-        "ios"
-      ],
-      "tags": [
-        "compatibility"
-      ],
-      "status": "active",
-      "added": "2026-12-10",
-      "featured": false,
-      "verified": false
     },
     {
       "id": "crystall1ne",
@@ -313,193 +296,6 @@
       "added": "2026-10-29",
       "featured": false,
       "verified": true
-    },
-    {
-      "id": "folio-paperless",
-      "url": "https://github.com/Kirari04/folio-paperless/releases/latest/download/altstore-source.json",
-      "name": "Folio for Paperless",
-      "subtitle": "Paperless-ngx client for iPhone. Uses your server and caches documents locally.",
-      "icon": "https://raw.githubusercontent.com/Kirari04/folio-paperless/v0.3.5/assets/images/icon.png",
-      "platforms": [
-        "ios"
-      ],
-      "tags": [
-        "productivity"
-      ],
-      "status": "active",
-      "added": "2026-12-10",
-      "featured": false,
-      "verified": false
-    },
-    {
-      "id": "kioku",
-      "url": "https://github.com/krmanik/kioku/releases/latest/download/altstore.json",
-      "name": "Kioku",
-      "subtitle": "Independent Anki port with add-ons. Use trusted add-ons and trusted networks for LAN sync.",
-      "icon": "https://raw.githubusercontent.com/krmanik/kioku/main/shared/icon/kioku-1024.png",
-      "platforms": [
-        "ios"
-      ],
-      "tags": [
-        "education"
-      ],
-      "status": "active",
-      "added": "2026-12-10",
-      "featured": false,
-      "verified": false
-    },
-    {
-      "id": "qbitcontrol",
-      "url": "https://raw.githubusercontent.com/Michael-128/qBitControl-releases/main/source-classic.json",
-      "name": "qBitControl",
-      "subtitle": "Remote qBittorrent client. Paid Patreon source; use HTTPS with certificate checks.",
-      "icon": "https://raw.githubusercontent.com/Michael-128/qBitControl/main/qBitControl/Assets.xcassets/AppIcon.appiconset/logo1.png",
-      "platforms": [
-        "ios"
-      ],
-      "tags": [
-        "tools"
-      ],
-      "status": "active",
-      "added": "2026-12-10",
-      "featured": false,
-      "verified": false
-    },
-    {
-      "id": "scummvm",
-      "url": "https://raw.githubusercontent.com/Vapor-StikStore/stikstore.github.io/refs/heads/main/sources/scummvm.json",
-      "name": "ScummVM",
-      "subtitle": "Classic adventure games using your own game files. Source maintained by StikStore.",
-      "icon": "https://raw.githubusercontent.com/scummvm/scummvm/v2026.4.0/dists/ios7/Images.xcassets/AppIcon.appiconset/icon4-1024.png",
-      "platforms": [
-        "ios"
-      ],
-      "tags": [
-        "games"
-      ],
-      "status": "active",
-      "added": "2026-12-10",
-      "featured": false,
-      "verified": false
-    },
-    {
-      "id": "twindesk",
-      "url": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/altstore.json",
-      "name": "TwinDesk",
-      "subtitle": "Clipboard and file sharing with a trusted companion computer.",
-      "icon": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/ios/TwinDesk/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
-      "platforms": [
-        "ios"
-      ],
-      "tags": [
-        "tools"
-      ],
-      "status": "active",
-      "added": "2026-12-10",
-      "featured": false,
-      "verified": false
-    },
-    {
-  "id": "rebelancap",
-  "url": "https://raw.githubusercontent.com/rebelancap/all-ports/main/apps-ios.json",
-  "name": "rebelancap Ports",
-  "subtitle": "Native game ports for iPhone and iPad. Supply your own game data where required.",
-  "icon": "https://raw.githubusercontent.com/rebelancap/all-ports/main/assets/source-icon.png",
-  "platforms": [
-    "ios"
-  ],
-  "tags": [
-    "games"
-  ],
-  "status": "active",
-  "added": "2026-12-10",
-  "featured": false,
-  "verified": false
-},
-{
-  "id": "stremio-ios",
-  "url": "https://gorlev.github.io/stremio-altstore/stremio-ios.json",
-  "name": "Stremio (iOS)",
-  "subtitle": "Community-maintained source for official Stremio iOS releases.",
-  "icon": "https://gorlev.github.io/stremio-altstore/stremio-icon-512.png",
-  "platforms": [
-    "ios"
-  ],
-  "tags": [
-    "entertainment"
-  ],
-  "status": "active",
-  "added": "2026-12-10",
-  "featured": false,
-  "verified": false
-},
-{
-  "id": "stremio-tvos",
-  "url": "https://gorlev.github.io/stremio-altstore/stremio-tvos.json",
-  "name": "Stremio (tvOS)",
-  "subtitle": "Community-maintained source for official Stremio Apple TV releases.",
-  "icon": "https://gorlev.github.io/stremio-altstore/stremio-icon-512.png",
-  "platforms": [
-    "tvos"
-  ],
-  "tags": [
-    "entertainment"
-  ],
-  "status": "active",
-  "added": "2026-12-10",
-  "featured": false,
-  "verified": false
-},
-    {
-  "id": "sm64coopdx",
-  "url": "https://raw.githubusercontent.com/LeoManrique/sm64coopdx-ios/main/apps.json",
-  "name": "SM64CoopDX",
-  "subtitle": "Unofficial native multiplayer port of Super Mario 64. Requires your own legally acquired ROM.",
-  "icon": "https://raw.githubusercontent.com/LeoManrique/sm64coopdx-ios/main/res/icon.icon/Assets/icon.png",
-  "platforms": [
-    "ios"
-  ],
-  "tags": [
-    "games"
-  ],
-  "status": "active",
-  "added": "2026-12-10",
-  "featured": false,
-  "verified": false
-},
-    {
-      "id": "portquarry",
-      "url": "https://atomsprout.com/portquarry/altstore.json",
-      "name": "PortQuarry",
-      "subtitle": "Run the original iOS 6 of the iPhone 4 on a modern iPhone or iPad. Downloads Apple's firmware on first launch.",
-      "icon": "https://atomsprout.com/portquarry/assets/icon.png",
-      "platforms": [
-        "ios"
-      ],
-      "tags": [
-        "emulator"
-      ],
-      "status": "active",
-      "added": "2026-12-10",
-      "featured": false,
-      "verified": false
-    },
-    {
-      "id": "dusklight",
-      "url": "https://twilitrealm.dev/apps.json",
-      "name": "Dusklight",
-      "subtitle": "Reverse-engineered reimplementation of Twilight Princess. Requires your own copy of the original game.",
-      "icon": "https://twilitrealm.dev/altstore/dusklight.png?v=2026-05-25-2",
-      "platforms": [
-        "ios"
-      ],
-      "tags": [
-        "games"
-      ],
-      "status": "active",
-      "added": "2026-12-10",
-      "featured": false,
-      "verified": false
     }
   ],
   "apps": [
@@ -557,55 +353,10 @@
       "repository": "willfaust/Madeira",
       "subtitle": "Run Windows PC games on iPhone.",
       "icon": "https://raw.githubusercontent.com/willfaust/Madeira/main/app/Madeira/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
-      "platforms": [
-        "ios"
-      ],
-      "tags": [
-        "emulator"
-      ],
+      "platforms": ["ios"],
+      "tags": ["emulator"],
       "status": "active",
       "added": "2026-12-02",
-      "featured": false,
-      "verified": false
-    },
-    {
-      "id": "openttdpad",
-      "name": "OpenTTDPad",
-      "developerName": "chrissotraidis",
-      "bundleIdentifier": "com.chrissotraidis.openttdpad",
-      "repository": "chrissotraidis/OpenTTDPad",
-      "assetPattern": "^OpenTTDPad-unsigned\\.ipa$",
-      "subtitle": "Unofficial OpenTTD preview for iPadOS 17+. Includes free game assets; online features are optional.",
-      "icon": "https://raw.githubusercontent.com/chrissotraidis/OpenTTDPad/v0.2.1/os/ios/AppIcon.png",
-      "platforms": [
-        "ios"
-      ],
-      "tags": [
-        "games",
-        "preview"
-      ],
-      "status": "active",
-      "added": "2026-12-10",
-      "featured": false,
-      "verified": false
-    },
-    {
-      "id": "osu-lazer",
-      "name": "osu!lazer",
-      "developerName": "ppy",
-      "bundleIdentifier": "sh.ppy.osulazer",
-      "repository": "ppy/osu",
-      "assetPattern": "^osu\\.iOS\\.ipa$",
-      "subtitle": "Rhythm game for iOS 15+. Online play uses an account and public gameplay records.",
-      "icon": "https://raw.githubusercontent.com/ppy/osu/2026.1117.0-lazer/osu.iOS/AppIcon76x76@2x~ipad.png",
-      "platforms": [
-        "ios"
-      ],
-      "tags": [
-        "games"
-      ],
-      "status": "active",
-      "added": "2026-12-10",
       "featured": false,
       "verified": false
     }
