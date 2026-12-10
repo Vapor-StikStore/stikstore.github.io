@@ -20,6 +20,23 @@
       "featured": false,
       "verified": true
     },
+        {
+      "id": "kernarium",
+      "url": "https://raw.githubusercontent.com/imxieyi/Kernarium/main/sideload/source.json",
+      "name": "Kernarium",
+      "subtitle": "Run Android on iPhone and iPad using a native Linux kernel.",
+      "icon": "https://raw.githubusercontent.com/imxieyi/Kernarium/main/sideload/andarium.png",
+      "platforms": [
+        "ios"
+      ],
+      "tags": [
+        "compatibility"
+      ],
+      "status": "active",
+      "added": "2026-12-10",
+      "featured": false,
+      "verified": false
+    },
     {
       "id": "crystall1ne",
       "url": "https://alt.crystall1ne.dev",
