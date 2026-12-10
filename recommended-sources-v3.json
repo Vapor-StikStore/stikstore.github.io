@@ -466,7 +466,24 @@
   "added": "2026-12-10",
   "featured": false,
   "verified": false
-}
+},
+    {
+      "id": "portquarry",
+      "url": "https://atomsprout.com/portquarry/altstore.json",
+      "name": "PortQuarry",
+      "subtitle": "Run the original iOS 6 of the iPhone 4 on a modern iPhone or iPad. Downloads Apple's firmware on first launch.",
+      "icon": "https://atomsprout.com/portquarry/assets/icon.png",
+      "platforms": [
+        "ios"
+      ],
+      "tags": [
+        "emulator"
+      ],
+      "status": "active",
+      "added": "2026-12-10",
+      "featured": false,
+      "verified": false
+    }
   ],
   "apps": [
     {
