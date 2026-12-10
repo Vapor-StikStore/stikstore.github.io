@@ -1,0 +1,32 @@
+{
+  "name": "ScummVM (StikStore source)",
+  "identifier": "app.stikstore.sources.scummvm",
+  "sourceURL": "https://raw.githubusercontent.com/Vapor-StikStore/stikstore.github.io/refs/heads/main/sources/scummvm.json",
+  "subtitle": "Official ScummVM releases listed by StikStore.",
+  "description": "A ScummVM source maintained by StikStore. App downloads come directly from the ScummVM project's official servers.",
+  "iconURL": "https://raw.githubusercontent.com/scummvm/scummvm/v2026.4.0/dists/ios7/Images.xcassets/AppIcon.appiconset/icon4-1024.png",
+  "website": "https://www.scummvm.org/",
+  "apps": [
+    {
+      "name": "ScummVM",
+      "bundleIdentifier": "org.scummvm.scummvm",
+      "developerName": "ScummVM Team",
+      "subtitle": "Play supported classic games using your own game files.",
+      "localizedDescription": "Play supported classic adventure and role-playing games using your own game files, or freeware games made available by their owners.\n\nCloud connections and local-network file transfer are optional. Enable the LAN file server only on a trusted network and turn it off when finished.\n\nThis source is maintained by StikStore and links directly to the official ScummVM iOS release.",
+      "iconURL": "https://raw.githubusercontent.com/scummvm/scummvm/v2026.4.0/dists/ios7/Images.xcassets/AppIcon.appiconset/icon4-1024.png",
+      "versions": [
+        {
+          "version": "2026.4.0",
+          "buildVersion": "2026.4.0",
+          "date": "2026-10-27T00:16:15Z",
+          "localizedDescription": "Official ScummVM 2026.4.0 iOS package, updated October 27, 2026. Release information: https://www.scummvm.org/en/downloads/",
+          "downloadURL": "https://downloads.scummvm.org/frs/scummvm/2026.4.0/scummvm-2026.4.0-ios9-15.5-armv7-arm64-signed.ipa",
+          "size": 148282206,
+          "minOSVersion": "9.0",
+          "sha256": "f2e837993c6f466b55622f9f230cd4b8039e01246fb5824050d26ba54be6df0f"
+        }
+      ]
+    }
+  ],
+  "news": []
+}
