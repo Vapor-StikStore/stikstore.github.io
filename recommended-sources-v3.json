@@ -381,7 +381,58 @@
       "added": "2026-12-10",
       "featured": false,
       "verified": false
-    }
+    },
+    {
+  "id": "rebelancap",
+  "url": "https://raw.githubusercontent.com/rebelancap/all-ports/main/apps-ios.json",
+  "name": "rebelancap Ports",
+  "subtitle": "Native game ports for iPhone and iPad. Supply your own game data where required.",
+  "icon": "https://raw.githubusercontent.com/rebelancap/all-ports/main/assets/source-icon.png",
+  "platforms": [
+    "ios"
+  ],
+  "tags": [
+    "games"
+  ],
+  "status": "active",
+  "added": "2026-12-10",
+  "featured": false,
+  "verified": false
+},
+{
+  "id": "stremio-ios",
+  "url": "https://gorlev.github.io/stremio-altstore/stremio-ios.json",
+  "name": "Stremio (iOS)",
+  "subtitle": "Community-maintained source for official Stremio iOS releases.",
+  "icon": "https://gorlev.github.io/stremio-altstore/stremio-icon-512.png",
+  "platforms": [
+    "ios"
+  ],
+  "tags": [
+    "entertainment"
+  ],
+  "status": "active",
+  "added": "2026-12-10",
+  "featured": false,
+  "verified": false
+},
+{
+  "id": "stremio-tvos",
+  "url": "https://gorlev.github.io/stremio-altstore/stremio-tvos.json",
+  "name": "Stremio (tvOS)",
+  "subtitle": "Community-maintained source for official Stremio Apple TV releases.",
+  "icon": "https://gorlev.github.io/stremio-altstore/stremio-icon-512.png",
+  "platforms": [
+    "tvos"
+  ],
+  "tags": [
+    "entertainment"
+  ],
+  "status": "active",
+  "added": "2026-12-10",
+  "featured": false,
+  "verified": false
+}
   ],
   "apps": [
     {
