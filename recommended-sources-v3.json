@@ -432,6 +432,23 @@
   "added": "2026-12-10",
   "featured": false,
   "verified": false
+},
+    {
+  "id": "sm64coopdx",
+  "url": "https://raw.githubusercontent.com/LeoManrique/sm64coopdx-ios/main/apps.json",
+  "name": "SM64CoopDX",
+  "subtitle": "Unofficial native multiplayer port of Super Mario 64. Requires your own legally acquired ROM.",
+  "icon": "https://raw.githubusercontent.com/LeoManrique/sm64coopdx-ios/main/res/icon.icon/Assets/icon.png",
+  "platforms": [
+    "ios"
+  ],
+  "tags": [
+    "games"
+  ],
+  "status": "active",
+  "added": "2026-12-10",
+  "featured": false,
+  "verified": false
 }
   ],
   "apps": [
