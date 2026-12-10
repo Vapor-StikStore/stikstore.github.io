@@ -483,6 +483,23 @@
       "added": "2026-12-10",
       "featured": false,
       "verified": false
+    },
+    {
+      "id": "dusklight",
+      "url": "https://twilitrealm.dev/apps.json",
+      "name": "Dusklight",
+      "subtitle": "Reverse-engineered reimplementation of Twilight Princess. Requires your own copy of the original game.",
+      "icon": "https://twilitrealm.dev/altstore/dusklight.png?v=2026-05-25-2",
+      "platforms": [
+        "ios"
+      ],
+      "tags": [
+        "games"
+      ],
+      "status": "active",
+      "added": "2026-12-10",
+      "featured": false,
+      "verified": false
     }
   ],
   "apps": [
